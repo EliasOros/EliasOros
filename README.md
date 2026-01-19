@@ -41,15 +41,21 @@
 ### 🗄 Databases
 
  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=postgresql,mysql,firebase,oracle&perline=10" />
+    <img src="https://skillicons.dev/icons?i=postgresql,mysql,sql,oracle&perline=10" />
   </a>
   
 ![Oracle](https://img.shields.io/badge/Oracle_SQL-F80000?style=for-the-badge&logo=oracle&logoColor=white)
 
+### ☁️ Cloud
+
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=firebase,aws,azure&perline=8" />
+</a>
+
 ### 🛠 Tools
 
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=eclipse,vscode,git,github,linux,docker&perline=10" />
+  <img src="https://skillicons.dev/icons?i=eclipse,vscode,idea,git,github,linux,docker&perline=10" />
 </a>
 
 
