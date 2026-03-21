@@ -35,7 +35,7 @@
 ### ⚙ Backend
 
  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=spring,laravel,fastapi&perline=10" />
+    <img src="https://skillicons.dev/icons?i=spring,fastapi&perline=10" />
   </a>
 
 ### 🗄 Databases
